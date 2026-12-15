@@ -1,0 +1,22 @@
+# Réglages personnels (générés au lancement)
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Divers
+*.log
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
